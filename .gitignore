@@ -1,0 +1,31 @@
+# Maven / Java build output
+/target/
+
+# Packaged artifacts
+*.war
+*.jar
+*.ear
+
+# Logs
+*.log
+logs/
+
+# Local runtime / server files
+/tomcat/
+
+# Environment and local config overrides
+.env
+.env.*
+*.local
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
